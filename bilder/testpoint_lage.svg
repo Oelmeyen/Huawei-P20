@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<rect width="1200" height="720" rx="18" fill="#f7f8fa"/>
+<text x="40" y="56" font-size="30" font-weight="700" fill="#1b1f24">Testpoint am Huawei P20 (EML), Lage auf der Platine</text>
+<text x="40" y="88" font-size="19" fill="#4a5360">Schematisch gezeichnet, nicht maßstäblich. Blick auf die geöffnete Rückseite, Kameras oben links.</text>
+<g transform="translate(40,120)">
+<rect width="360" height="560" rx="38" fill="#2a2e35"/>
+<rect x="14" y="14" width="332" height="532" rx="28" fill="#15181d"/>
+<rect x="34" y="30" width="62" height="54" rx="6" fill="#aeb4bd"/><circle cx="65" cy="57" r="19" fill="#0b0d10" stroke="#5b636e" stroke-width="3"/>
+<rect x="34" y="90" width="62" height="62" rx="6" fill="#aeb4bd"/><circle cx="65" cy="121" r="22" fill="#0b0d10" stroke="#5b636e" stroke-width="3"/>
+<path d="M104 78h110v82l14 14v26h-34v8H92v-46z" fill="#c9cdd4"/>
+<path d="M226 74h100v112h-80l-20-24z" fill="#dcd9cf"/>
+<rect x="132" y="212" width="50" height="17" fill="#8a7f72"/><rect x="238" y="212" width="66" height="17" fill="#b9ad9b"/>
+<rect x="30" y="244" width="300" height="288" rx="10" fill="#23272e"/>
+<rect x="136" y="229" width="42" height="303" fill="#0f1115"/><rect x="236" y="229" width="70" height="303" fill="#0f1115"/>
+<text x="44" y="400" font-size="22" fill="#8c95a3">Akku</text>
+<rect x="183" y="198" width="54" height="44" rx="6" fill="none" stroke="#d7263d" stroke-width="4"/>
+</g>
+<path d="M280 320 L470 152 M280 362 L470 658" stroke="#d7263d" stroke-width="2.5" stroke-dasharray="7 6"/>
+<g transform="translate(470,150)">
+<rect width="690" height="510" rx="14" fill="#20242a" stroke="#d7263d" stroke-width="4"/>
+<path d="M4 18 a14 14 0 0 1 14 -14 H452 V128 L420 158 H330 L300 180 H180 L150 158 H4z" fill="#c9cdd4"/>
+<text x="26" y="62" font-size="21" font-weight="600" fill="#2b3037">Silberne Abschirmung = Masse</text>
+<text x="26" y="92" font-size="18" fill="#3d444d">Hier die zweite Pinzettenspitze anlegen</text>
+<path d="M480 4H672a14 14 0 0 1 14 14V160H560L480 100z" fill="#dcd9cf"/>
+<rect x="4" y="205" width="128" height="120" fill="#8a7f72"/><rect x="560" y="205" width="126" height="120" fill="#b9ad9b"/>
+<path d="M152 362V262a72 72 0 0 1 144 0V362z" fill="#d9a441"/><circle cx="222" cy="292" r="36" fill="#3a3f47" stroke="#9a7430" stroke-width="7"/>
+<text x="224" y="390" text-anchor="middle" font-size="17" fill="#cfd5dd">Schraubring</text>
+<rect x="362" y="206" width="180" height="104" rx="4" fill="#2f4152" stroke="#8fa3b5" stroke-width="3"/>
+<g fill="#e3b04b"><rect x="368" y="222" width="22" height="26"/><rect x="368" y="270" width="22" height="26"/><rect x="404" y="216" width="28" height="18"/><rect x="440" y="216" width="28" height="18"/><rect x="476" y="216" width="28" height="18"/><rect x="404" y="282" width="28" height="18"/><rect x="440" y="282" width="28" height="18"/><rect x="476" y="282" width="28" height="18"/></g>
+<text x="452" y="193" text-anchor="middle" font-size="17" fill="#cfd5dd">kleiner Steckverbinder</text>
+<g fill="#e3b04b"><circle cx="328" cy="224" r="11"/><circle cx="328" cy="304" r="11"/><circle cx="328" cy="344" r="11"/><path d="M324 252h8v10h10v8h-10v10h-8v-10h-10v-8h10z"/></g>
+<circle cx="328" cy="224" r="24" fill="none" stroke="#ff3b52" stroke-width="5"/>
+<path d="M556 428 C470 420 372 372 349 262" fill="none" stroke="#ff3b52" stroke-width="4"/>
+<path d="M344 246l-3 21 18-5z" fill="#ff3b52"/>
+<text x="664" y="458" text-anchor="end" font-size="23" font-weight="700" fill="#ff6b7d">TESTPOINT: der oberste runde Goldpunkt</text>
+<text x="664" y="487" text-anchor="end" font-size="17" fill="#cfd5dd">Das Pluszeichen und die beiden Punkte darunter sind nicht gemeint</text>
+</g>
+</svg>

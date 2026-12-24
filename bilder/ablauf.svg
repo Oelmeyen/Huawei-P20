@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 470" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<rect width="1200" height="470" rx="18" fill="#f7f8fa"/>
+<text x="40" y="54" font-size="28" font-weight="700" fill="#1b1f24">Vom gesperrten EMUI 12 zu Android 14</text>
+<g transform="translate(40,84)">
+<rect width="250" height="250" rx="14" fill="#fff" stroke="#c8ced6" stroke-width="2"/><text x="20" y="38" font-size="17" fill="#5b6470">Ausgangslage</text><text x="20" y="72" font-size="24" font-weight="700" fill="#1b1f24">EMUI 12.0.0.225</text>
+<rect x="20" y="92" width="120" height="32" rx="16" fill="#d7263d"/><text x="80" y="114" text-anchor="middle" font-size="17" font-weight="600" fill="#fff">locked</text>
+<text x="20" y="160" font-size="17" fill="#3d444d">Huawei gibt keine</text><text x="20" y="184" font-size="17" fill="#3d444d">Codes mehr aus.</text><text x="20" y="208" font-size="17" fill="#3d444d">HiSuite bietet keine</text><text x="20" y="232" font-size="17" fill="#3d444d">Rückstufung an.</text></g>
+<g transform="translate(330,84)">
+<rect width="250" height="250" rx="14" fill="#fff" stroke="#c8ced6" stroke-width="2"/><text x="20" y="38" font-size="17" fill="#5b6470">Testpoint, Skript 4</text><text x="20" y="72" font-size="24" font-weight="700" fill="#1b1f24">Unlock-Eintrag</text>
+<rect x="20" y="92" width="190" height="32" rx="16" fill="#b45309"/><text x="115" y="114" text-anchor="middle" font-size="17" font-weight="600" fill="#fff">meldet weiter locked</text>
+<text x="20" y="160" font-size="17" fill="#3d444d">Der Eintrag steht im</text><text x="20" y="184" font-size="17" fill="#3d444d">Gerät, aber EMUI 12</text><text x="20" y="208" font-size="17" fill="#3d444d">beachtet ihn nicht.</text></g>
+<g transform="translate(620,84)">
+<rect width="250" height="250" rx="14" fill="#fff" stroke="#c8ced6" stroke-width="2"/><text x="20" y="38" font-size="17" fill="#5b6470">Testpoint, Skript 9</text><text x="20" y="72" font-size="24" font-weight="700" fill="#1b1f24">EMUI 9.1.0.380</text>
+<rect x="20" y="92" width="120" height="32" rx="16" fill="#15803d"/><text x="80" y="114" text-anchor="middle" font-size="17" font-weight="600" fill="#fff">unlocked</text>
+<text x="20" y="160" font-size="17" fill="#3d444d">Der alte Bootloader</text><text x="20" y="184" font-size="17" fill="#3d444d">erkennt den Eintrag.</text><text x="20" y="208" font-size="17" fill="#3d444d">Ab hier geht normales</text><text x="20" y="232" font-size="17" fill="#3d444d">Fastboot.</text></g>
+<g transform="translate(910,84)">
+<rect width="250" height="250" rx="14" fill="#fff" stroke="#15803d" stroke-width="3"/><text x="20" y="38" font-size="17" fill="#5b6470">Fastboot, Skript 11</text><text x="20" y="72" font-size="24" font-weight="700" fill="#1b1f24">LeaOS 21</text>
+<rect x="20" y="92" width="120" height="32" rx="16" fill="#15803d"/><text x="80" y="114" text-anchor="middle" font-size="17" font-weight="600" fill="#fff">Android 14</text>
+<text x="20" y="160" font-size="17" fill="#3d444d">Kernel und Recovery</text><text x="20" y="184" font-size="17" fill="#3d444d">bleiben die von</text><text x="20" y="208" font-size="17" fill="#3d444d">EMUI 9.1.</text></g>
+<g fill="none" stroke="#5b6470" stroke-width="4"><path d="M294 209h24M584 209h24M874 209h24"/></g><g fill="#5b6470"><path d="M328 209l-12-8v16zM618 209l-12-8v16zM908 209l-12-8v16z"/></g>
+<path d="M1035 344v44H165v-32" fill="none" stroke="#2563eb" stroke-width="3" stroke-dasharray="8 6"/><path d="M165 342l-8 14h16z" fill="#2563eb"/><path d="M745 388v-32" fill="none" stroke="#2563eb" stroke-width="3" stroke-dasharray="8 6"/><path d="M745 342l-8 14h16z" fill="#2563eb"/>
+<text x="600" y="420" text-anchor="middle" font-size="18" fill="#2563eb">Rückweg: Skript 11 mit -Zurueck bringt EMUI 9.1, Skript 9 mit -Zurueck die eigene Sicherung von EMUI 12</text>
+<text x="600" y="447" text-anchor="middle" font-size="16" fill="#5b6470">Der Rückweg ist nur in der Simulation geprüft, am Gerät wurde er nicht gebraucht</text>
+</svg>
