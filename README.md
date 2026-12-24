@@ -72,6 +72,6 @@ Ohne diese Projekte gäbe es den Weg nicht:
 - [UnlockedHuaweiBootloader](https://github.com/werasik2aa/UnlockedHuaweiBootloader): Fundort der passenden Werks-Loader.
 - [honor-play-a14-flash-guide](https://github.com/erha-erha/honor-play-a14-flash-guide) und [huawei-enjoy9plus-a14-flash-guide](https://github.com/erha-erha/huawei-enjoy9plus-a14-flash-guide): LeaOS auf demselben Chip und der Trick mit dem Treiber.
 - [LeaOS](https://sourceforge.net/projects/altairfr-huawei/files/LeaOS-21.0/) von AltairFR und Iceows.
-- [Testpoint-Foto von Passware](https://support.passware.com/hc/article_attachments/360098924234), Vorlage für die Zeichnung in der Anleitung.
+- [Testpoint-Foto von Passware](https://support.passware.com/hc/article_attachments/360098924234), in der Anleitung eingebunden und Vorlage für die Zeichnung.
 
 Der Code steht unter der [MIT-Lizenz](LICENSE), Herkunft und Änderungen stehen in [NOTICE](NOTICE). Huawei, EMUI und HiSuite sind Marken von Huawei. Dieses Projekt hat mit Huawei nichts zu tun.

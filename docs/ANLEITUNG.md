@@ -78,7 +78,11 @@ Telefon ausschalten, USB abziehen, Rückseite öffnen und die Abdeckung über de
 
 ![Lage des Testpoints](../bilder/testpoint_lage.svg)
 
-Der Testpoint ist der **oberste** runde Goldpunkt rechts neben dem goldenen Schraubring und links neben dem kleinen Steckverbinder, direkt unter der silbernen Abschirmung. Vergleich die Stelle mit dem [echten Foto](https://support.passware.com/hc/article_attachments/360098924234). Die Zeichnung ist nur eine Orientierung.
+Der Testpoint ist der **oberste** runde Goldpunkt rechts neben dem goldenen Schraubring und links neben dem kleinen Steckverbinder, direkt unter der silbernen Abschirmung. Die Zeichnung ist nur eine Orientierung, maßgeblich ist das Foto. Der rote Pfeil zeigt auf den richtigen Punkt:
+
+<a href="https://support.passware.com/hc/article_attachments/360098924234"><img src="https://support.passware.com/hc/article_attachments/360098924234" width="560" alt="Geöffnetes Huawei P20, ein roter Pfeil markiert den Testpoint unter der silbernen Abschirmung"></a>
+
+*Foto: [Passware](https://support.passware.com/hc/article_attachments/360098924234), von dort eingebunden. Ein Klick öffnet es in voller Größe, zum Hineinzoomen.*
 
 ### So löst du den Testpoint aus
 
