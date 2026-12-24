@@ -1,0 +1,28 @@
+# Geraetespezifische Daten aus der Sicherung (nvme, oeminfo, modemnvm und andere).
+# NIE veroeffentlichen.
+backups/
+*.bin
+
+# Fremde Dateien und grosse Downloads, holt 00_einrichten.ps1 oder der Nutzer selbst
+skripte/bootloaders/
+skripte/platform-tools/
+skripte/firmware/
+skripte/_download/
+skripte/libusb64.dll
+skripte/treiber/*
+!skripte/treiber/HwBind.cs
+skripte/rom/*
+!skripte/rom/userdata_leer.img
+*.rar
+*.zip
+*.xz
+
+# Protokolle und Zwischenstaende der eigenen Laeufe (enthalten Seriennummer und Benutzernamen)
+skripte/*.txt
+!skripte/requirements.txt
+skripte/flash_stand.json*
+__pycache__/
+
+# Zwischendateien aus werkzeuge
+werkzeuge/*.raw
+werkzeuge/*.img
