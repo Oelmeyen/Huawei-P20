@@ -1,0 +1,134 @@
+Start 2026-12-24 00:27:49
+Datei: EML-L29+9.1.0.380(C43210R1P12T8).rar, 4565452986 Byte
+MD5 7933b3b4ef887d8901d7465c3c85e0c3 stimmt mit der Downloadseite: EML-L29 9.1.0.380 C432, androidfilehost.com fid 10620683726822057432
+
+== Inhalt des Archivs ==
+    1272688044  dload\EML-L29_hw_eu\update_sd_EML-L29_hw_eu.zip  [verschluesselt]
+    3292764163  dload\update_sd.zip  [verschluesselt]
+            59  Password.txt
+Passwort gefunden: EMLEU https://ministryofsolutions.com
+Schon entpackt, Dateigroessen stimmen.
+
+== dload\update_sd.zip ==
+            51  META-INF/com/google/android/updater-script
+            19  SD_update.tag
+             8  full_mainpkg.tag
+       3450832  META-INF/com/google/android/update-binary
+           173  SOFTWARE_VER_LIST.mbn
+    4286625844  UPDATE.APP
+          1456  META-INF/com/android/otacert
+           539  META-INF/MANIFEST.MF
+           592  META-INF/CERT.SF
+          1555  META-INF/CERT.RSA
+  -- SOFTWARE_VER_LIST.mbn
+        Emily_Global_B000
+        Emily_Global_B000_Xloader
+        Emily_Global_C999_Xloader
+        Emily_EMUI9.0.0_Global
+        Emily_Global_150_Xloader
+        Emily_Global-CUST 9.0.0(C999)
+        Emily_Global_C999
+  -- UPDATE.APP
+  SHA256RSA                   256  2020.01.03 17.54.44  hw=HW7x27  fab7b38a48e615e3
+  CRC                      261532  2020.01.03 17.54.44  hw=HW7x27  c89cd54e36bd9fcd
+  CURVER                       29  2020.01.03 17.54.44  hw=HW7x27  e78f2b478a762cbf
+        Emily_Global-CUST 9.0.0(C999)
+  VERLIST                     173  2020.01.03 17.54.44  hw=HW7x27  94fde787c82b7fa9
+        Emily_Global_B000
+        Emily_Global_B000_Xloader
+        Emily_Global_C999_Xloader
+        Emily_EMUI9.0.0_Global
+        Emily_Global_150_Xloader
+        Emily_Global-CUST 9.0.0(C999)
+        Emily_Global_C999
+  PACKAGE_TYPE                 15  2020.01.03 17.54.44  hw=HW7x27  004d0722055a60b5
+        OFFLINE_UPDATE
+  HISIUFS_GPT              200704  2020.01.03 17.54.44  hw=HW7x27  70f7a6f03783647b
+  XLOADER                  180224  2020.01.03 17.54.44  hw=HW7x27  a577a146ab487bde
+  FASTBOOT                3694656  2020.01.03 17.54.44  hw=HW7x27  ff5e350303389c87
+  DTS                    20781056  2020.01.03 17.54.44  hw=HW7x27  62a35d6b7518d83c
+  DTO                     3489280  2020.01.03 17.54.45  hw=HW7x27  ac7d5cb32b4343e3
+  VECTOR                  1218880  2020.01.03 17.54.45  hw=HW7x27  b880445a82a4f028
+  FW_LPM3                  225408  2020.01.03 17.54.45  hw=HW7x27  8a74f70844fc4d38
+  HHEE                      69696  2020.01.03 17.54.45  hw=HW7x27  1531fc37e6712e11
+  TEEOS                   3265152  2020.01.03 17.54.45  hw=HW7x27  bd14870ec3da660d
+  TRUSTFIRMWARE            184128  2020.01.03 17.54.45  hw=HW7x27  b0fb43c005654deb
+  SENSORHUB               2521152  2020.01.03 17.54.45  hw=HW7x27  81164db4507318fe
+  FW_HIFI                 5951936  2020.01.03 17.54.45  hw=HW7x27  9d047f0a9c8142bd
+  KERNEL                 25165824  2020.01.03 17.54.45  hw=HW7x27  e8764c9ada1d62cf
+  VBMETA                    16384  2020.01.03 17.54.45  hw=HW7x27  ec348f43b03525c0
+  MODEMNVM_UPDATE         8082420  2020.01.03 17.54.45  hw=HW7x27  4ca09e198b4afc60
+  MODEMNVM_CUST           1317093  2020.01.03 17.54.45  hw=HW7x27  c554c638b0c86d8f
+  RECOVERY_RAMDISK       33554432  2020.01.03 17.54.45  hw=HW7x27  21f580b68d024ce0
+  RECOVERY_VENDOR        16777216  2020.01.03 17.54.46  hw=HW7x27  936997b1c39d4283
+  RECOVERY_VBMETA            7104  2020.01.03 17.54.46  hw=HW7x27  8fad5c5c5adc8a00
+  ENG_VENDOR             12582912  2020.01.03 17.54.46  hw=HW7x27  74ffad5e6832918f
+  ENG_SYSTEM             12582912  2020.01.03 17.54.46  hw=HW7x27  28f466c23070002d
+  HDCP                     221696  2020.01.03 17.54.46  hw=HW7x27  6682dd7af82620ef
+  CACHE                     77948  2020.01.03 17.54.46  hw=HW7x27  d38a7d59649cf90a
+  SYSTEM               1851586472  2020.01.03 17.54.46  hw=HW7x27  93ea9c892103f13f
+  CUST                   56717440  2020.01.03 17.55.08  hw=HW7x27  067fe0667e4ae2f4
+  ISP_FIRMWARE           10095936  2020.01.03 17.55.09  hw=HW7x27  09fb7a14cba4abc6
+  MODEM_FW               58720256  2020.01.03 17.55.09  hw=HW7x27  20d22f12373d4bd8
+  HISEE_IMG                589808  2020.01.03 17.55.09  hw=HW7x27  e7391a3ac6c49fa9
+  HISEE_FS                  57492  2020.01.03 17.55.09  hw=HW7x27  144dc8c6739d927c
+  VENDOR                592146628  2020.01.03 17.55.09  hw=HW7x27  740903b25d542a06
+  VERSION                 4530396  2020.01.03 17.55.17  hw=HW7x27  0571bc4790aa0e9f
+  ODM                    57536628  2020.01.03 17.55.17  hw=HW7x27  cabba0edfc7da601
+  PRODUCT               598608260  2020.01.03 17.55.17  hw=HW7x27  2cb5cccedc3d5bff
+  PREAS                 767439372  2020.01.03 17.55.24  hw=HW7x27  1797c89b40d0c2c8
+  PREAVS                  4571264  2020.01.03 17.55.33  hw=HW7x27  ce30ca430d65500b
+  PRELOAD                 4530396  2020.01.03 17.55.33  hw=HW7x27  2530f774567043f8
+  ERECOVERY_KERNEL       25165824  2020.01.03 17.55.33  hw=HW7x27  e8764c9ada1d62cf
+  ERECOVERY_VENDOR       16777216  2020.01.03 17.55.34  hw=HW7x27  936997b1c39d4283
+  ERECOVERY_RAMDIS       33554432  2020.01.03 17.55.34  hw=HW7x27  21f580b68d024ce0
+  ERECOVERY_VBMETA           7104  2020.01.03 17.55.34  hw=HW7x27  5d3f09ed782e1e16
+  USERDATA               33554712  2020.01.03 17.55.34  hw=HW7x27  cb84a3b1b44cc238
+  UFSFW                  10596288  2020.01.03 17.55.35  hw=HW7x27  6dd7c2a06cc14229
+  PATCH                   5312732  2020.01.03 17.55.35  hw=HW7x27  378391fbb1090800
+  48 Partitionen, 20 Sekunden
+
+== dload\EML-L29_hw_eu\update_sd_EML-L29_hw_eu.zip ==
+            19  SD_update.tag
+             8  full_mainpkg.tag
+       3450832  META-INF/com/google/android/update-binary
+            81  META-INF/com/google/android/updater-script
+           173  SOFTWARE_VER_LIST.mbn
+    1548055460  update_EML-L29_hw_eu.app
+          1456  META-INF/com/android/otacert
+           539  META-INF/MANIFEST.MF
+           592  META-INF/CERT.SF
+          1555  META-INF/CERT.RSA
+  -- SOFTWARE_VER_LIST.mbn
+        Emily_Global_B000
+        Emily_Global_B000_Xloader
+        Emily_Global_C999_Xloader
+        Emily_EMUI9.0.0_Global
+        Emily_Global_150_Xloader
+        Emily_Global-CUST 9.0.0(C999)
+        Emily_Global_C999
+  -- update_EML-L29_hw_eu.app
+  SHA256RSA                   256  2020.01.03 18.16.18  hw=HW7x27  ac71acd6145ce1ce
+  CRC                       94444  2020.01.03 18.16.18  hw=HW7x27  4ecc7a29b00d9295
+  CURVER                       29  2020.01.03 18.16.18  hw=HW7x27  e78f2b478a762cbf
+        Emily_Global-CUST 9.0.0(C999)
+  VERLIST                     173  2020.01.03 18.16.18  hw=HW7x27  94fde787c82b7fa9
+        Emily_Global_B000
+        Emily_Global_B000_Xloader
+        Emily_Global_C999_Xloader
+        Emily_EMUI9.0.0_Global
+        Emily_Global_150_Xloader
+        Emily_Global-CUST 9.0.0(C999)
+        Emily_Global_C999
+  PACKAGE_TYPE                 15  2020.01.03 18.16.18  hw=HW7x27  004d0722055a60b5
+        OFFLINE_UPDATE
+  VERSION                 5325056  2020.01.03 18.16.18  hw=HW7x27  be6ecf4cbba6cfe7
+  PRELOAD                 4657744  2020.01.03 18.16.18  hw=HW7x27  b76ceee011d9db63
+  USERDATA             1537221324  2020.01.03 18.16.18  hw=HW7x27  aab1074ccac5f66d
+  8 Partitionen, 4 Sekunden
+
+== Zusammenfassung ==
+Pakete mit Partitionen: 2, Fehler: 0
+  dload\update_sd.zip: SHA256RSA, CRC, CURVER, VERLIST, PACKAGE_TYPE, HISIUFS_GPT, XLOADER, FASTBOOT, DTS, DTO, VECTOR, FW_LPM3, HHEE, TEEOS, TRUSTFIRMWARE, SENSORHUB, FW_HIFI, KERNEL, VBMETA, MODEMNVM_UPDATE, MODEMNVM_CUST, RECOVERY_RAMDISK, RECOVERY_VENDOR, RECOVERY_VBMETA, ENG_VENDOR, ENG_SYSTEM, HDCP, CACHE, SYSTEM, CUST, ISP_FIRMWARE, MODEM_FW, HISEE_IMG, HISEE_FS, VENDOR, VERSION, ODM, PRODUCT, PREAS, PREAVS, PRELOAD, ERECOVERY_KERNEL, ERECOVERY_VENDOR, ERECOVERY_RAMDIS, ERECOVERY_VBMETA, USERDATA, UFSFW, PATCH
+  dload\EML-L29_hw_eu\update_sd_EML-L29_hw_eu.zip: SHA256RSA, CRC, CURVER, VERLIST, PACKAGE_TYPE, VERSION, PRELOAD, USERDATA
+FERTIG

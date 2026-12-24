@@ -1,0 +1,14 @@
+Start 2026-12-24 01:21:35
+Hinweis: laeuft noch im Hintergrund: HiSuite. Bitte HiSuite beenden.
+== Treiber HUAWEI USB COM 1.0 ==
+bereit: C:\WINDOWS\INF\oem34.inf
+Zuweisung bereit, Strukturen 32 1568 584
+== Warte auf Testpoint-Modus ==
+Telefon ist AUS und abgesteckt. Testpoint mit Pinzette auf Masse halten, USB einstecken, nach 3 Sekunden Pinzette weg.
+Hoher Dreifachton = Testpoint erkannt. Tiefer Ton = Telefon hat normal gestartet, nochmal versuchen.
+ERKANNT. Pinzette weg, nichts mehr anfassen. OK | Ports | HUAWEI USB COM 1.0 (COM3)
+COM-Port bereit: HUAWEI USB COM 1.0 (COM3)
+== flashen.py schreiben ==
+Rebooting                                          OKAY [  0.004s]
+Finished. Total time: 0.004s
+ENDE (0)

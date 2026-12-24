@@ -1,0 +1,7 @@
+Start 2026-12-24 01:44:14
+Datei: C:\Users\<NAME>\Downloads\LeaOS-21.0-20260118-iceows-google-pot.img.xz, 1357554880 Byte
+SHA-256 gepackt:  94521d0c3f52151811d912153c1b1b14634edc17af86e02c53f52baf8a9d0de5
+Entpackt: 2197798912 Byte, Dateisystem erofs
+SHA-256 entpackt: 5cb497cbfdc37072043afa3c7a5d1c66c404640e8131d0500bd2840e59ad646a
+Leere Datenpartition: in Ordnung
+ROM BEREIT

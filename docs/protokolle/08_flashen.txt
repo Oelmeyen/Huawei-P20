@@ -1,0 +1,103 @@
+Start vorbereiten 2026-12-24 01:14:37
+== UPDATE.APP ==
+== update_EML-L29_hw_eu.app ==
+Neue Aufteilung: 3 + 64 Partitionen
+  system             sparse     1851586472 Byte, belegt   2608857088 von   2608857088 ab 0x145000000
+  vendor             sparse      592146628 Byte, belegt    998244352 von    998244352 ab 0x34000000
+  product            sparse      598608260 Byte, belegt   1736441856 von   1736441856 ab 0xdd800000
+  odm                sparse       57536628 Byte, belegt    150994944 von    150994944 ab 0x7c000000
+  cust               sparse       56717440 Byte, belegt     92274688 von    201326592 ab 0x70000000
+  preas              sparse      767439372 Byte, belegt   1317011456 von   1317011456 ab 0x8d000000
+  preavs             sparse        4571264 Byte, belegt     33554432 von     33554432 ab 0xdb800000
+  cache              sparse          77948 Byte, belegt    134217728 von    134217728 ab 0x85000000
+  patch              sparse        5312732 Byte, belegt     33554432 von    209715200 ab 0x1e0800000
+  eng_system         roh          12582912 Byte, belegt     12582912 von     12582912 ab 0x22200000
+  eng_vendor         roh          12582912 Byte, belegt     12582912 von     12582912 ab 0x2b400000
+  version            sparse        5325056 Byte, belegt     33554432 von     33554432 ab 0x32000000
+  preload            sparse        4657744 Byte, belegt      8388608 von      8388608 ab 0x6f800000
+  userdata           sparse     1537221324 Byte, belegt   4294967296 von   4294967296 ab 0x1ed000000
+  modem_fw           signiert     58720256 Byte, belegt     58716160 von     58720256 ab 0x27c00000
+  modemnvm_update    roh           8082420 Byte, belegt      8082420 von     16777216 ab 0x2c800000
+  modemnvm_cust      roh           1317093 Byte, belegt      1317093 von     41943040 ab 0x2d800000
+  hisee_img          roh            589808 Byte, belegt       589808 von      4194304 ab 0x16e00000
+  hisee_fs           sparse          57492 Byte, belegt      8388608 von      8388608 ab 0x17600000
+  isp_firmware       signiert     10095936 Byte, belegt     10091840 von     14680064 ab 0x19000000
+  fw_hifi            signiert      5951936 Byte, belegt      5947840 von     12582912 ab 0x19e00000
+  fw_lpm3            signiert       225408 Byte, belegt       221312 von       262144 ab 0x16900000
+  sensorhub          signiert      2521152 Byte, belegt      2517056 von     16777216 ab 0x1b200000
+  hdcp               signiert       221696 Byte, belegt       217600 von      1048576 ab 0x16d00000
+  vector             signiert      1218880 Byte, belegt      1214784 von      4194304 ab 0x18a00000
+  recovery_ramdisk   roh          33554432 Byte, belegt     33554432 von     33554432 ab 0x22e00000
+  recovery_vendor    roh          16777216 Byte, belegt     16777216 von     16777216 ab 0x24e00000
+  recovery_vbmeta    signiert         7104 Byte, belegt         3008 von      2097152 ab 0x2c000000
+  erecovery_kernel   signiert     25165824 Byte, belegt     25161728 von     25165824 ab 0x1c200000
+  erecovery_ramdisk  roh          33554432 Byte, belegt     33554432 von     33554432 ab 0x1da00000
+  erecovery_vendor   roh          16777216 Byte, belegt     16777216 von     16777216 ab 0x1fa00000
+  erecovery_vbmeta   signiert         7104 Byte, belegt         3008 von      2097152 ab 0x2c200000
+  kernel             signiert     25165824 Byte, belegt     25161728 von     25165824 ab 0x20a00000
+  dts                signiert     20781056 Byte, belegt     20776960 von     22020096 ab 0x25e00000
+  dto                signiert      3489280 Byte, belegt      3485184 von      7340032 ab 0x27300000
+  vbmeta             signiert        16384 Byte, belegt        12288 von      4194304 ab 0x2c400000
+  hhee               signiert        69696 Byte, belegt        65600 von      4194304 ab 0x17200000
+  teeos              signiert      3265152 Byte, belegt      3261056 von      8388608 ab 0x1aa00000
+  trustfirmware      signiert       184128 Byte, belegt       180032 von      2097152 ab 0x27a00000
+  fastboot           signiert      3694656 Byte, belegt      3690560 von     12582912 ab 0x17e00000
+  xloader            roh            180224 Byte, belegt       180224 von       262144 ab 0x0
+Sicherung voll_20261224_004312: 18 signierte Teile nachgerechnet und in Ordnung, 0 nicht
+VORBEREITUNG FERTIG
+Start schreiben 2026-12-24 01:22:22
+product = 'kirin970'
+Sicherung: C:\Users\<NAME>\Downloads\k970unlock\backups\voll_20261224_004312
+  Sicherung ergaenzt: ptable_lu3
+  Sicherung ergaenzt: frp
+  Sicherung ergaenzt: xloader_b
+  Aufteilung in der Sicherung: 70 Partitionen, super: ja
+  Geraeteeigene Bereiche liegen in beiden Aufteilungen gleich: 21
+  Abbilder unveraendert: 42
+Schon fertig: 0, offen: 42
+Ab jetzt wird geschrieben. Alle Daten auf dem Telefon sind danach weg. USB-Kabel bis zum Ende nicht beruehren.
+Zum Starten FLASHEN eintippen und Enter. Alles andere bricht ab, ohne etwas zu schreiben.
+  Partitionstabelle geschrieben und zurueckgelesen, Datenbereich 120 GB
+  system             geschrieben und zurueckgelesen,  2608304128 Byte, 152 s
+  vendor             geschrieben und zurueckgelesen,   997986304 Byte,  47 s
+  product            geschrieben und zurueckgelesen,  1736052736 Byte,  71 s
+  odm                geschrieben und zurueckgelesen,   150904832 Byte,   6 s
+  cust               geschrieben und zurueckgelesen,    92188672 Byte,   4 s
+  preas              geschrieben und zurueckgelesen,  1316700160 Byte,  68 s
+  preavs             geschrieben und zurueckgelesen,    33480704 Byte,   1 s
+  cache              geschrieben und zurueckgelesen,       77824 Byte,   0 s
+  patch              geschrieben und zurueckgelesen,     5312512 Byte,   1 s
+  eng_system         geschrieben und zurueckgelesen,    12582912 Byte,   1 s
+  eng_vendor         geschrieben und zurueckgelesen,    12582912 Byte,   1 s
+  version            geschrieben und zurueckgelesen,     5324800 Byte,   1 s
+  preload            geschrieben und zurueckgelesen,     4657152 Byte,   1 s
+  userdata           geschrieben und zurueckgelesen,  1537212416 Byte,  96 s
+  modem_fw           geschrieben und zurueckgelesen,    58720256 Byte,   4 s
+  modemnvm_update    geschrieben und zurueckgelesen,     8085504 Byte,   1 s
+  modemnvm_cust      geschrieben und zurueckgelesen,     1318912 Byte,   0 s
+  hisee_img          geschrieben und zurueckgelesen,      589824 Byte,   0 s
+  hisee_fs           geschrieben und zurueckgelesen,       57344 Byte,   0 s
+  isp_firmware       geschrieben und zurueckgelesen,    10096640 Byte,   1 s
+  fw_hifi            geschrieben und zurueckgelesen,     5955584 Byte,   0 s
+  fw_lpm3            geschrieben und zurueckgelesen,      229376 Byte,   0 s
+  sensorhub          geschrieben und zurueckgelesen,     2523136 Byte,   0 s
+  hdcp               geschrieben und zurueckgelesen,      225280 Byte,   0 s
+  vector             geschrieben und zurueckgelesen,     1220608 Byte,   0 s
+  recovery_ramdisk   geschrieben und zurueckgelesen,    33554432 Byte,   2 s
+  recovery_vendor    geschrieben und zurueckgelesen,    16777216 Byte,   1 s
+  recovery_vbmeta    geschrieben und zurueckgelesen,        8192 Byte,   0 s
+  erecovery_kernel   geschrieben und zurueckgelesen,    25165824 Byte,   2 s
+  erecovery_ramdisk  geschrieben und zurueckgelesen,    33554432 Byte,   2 s
+  erecovery_vendor   geschrieben und zurueckgelesen,    16777216 Byte,   1 s
+  erecovery_vbmeta   geschrieben und zurueckgelesen,        8192 Byte,   0 s
+  kernel             geschrieben und zurueckgelesen,    25165824 Byte,   2 s
+  dts                geschrieben und zurueckgelesen,    20783104 Byte,   1 s
+  dto                geschrieben und zurueckgelesen,     3489792 Byte,   0 s
+  vbmeta             geschrieben und zurueckgelesen,       16384 Byte,   0 s
+  hhee               geschrieben und zurueckgelesen,       73728 Byte,   0 s
+  teeos              geschrieben und zurueckgelesen,     3268608 Byte,   0 s
+  trustfirmware      geschrieben und zurueckgelesen,      184320 Byte,   0 s
+  fastboot           geschrieben und zurueckgelesen,     3698688 Byte,   0 s
+  xloader            geschrieben und zurueckgelesen,      180224 Byte,   0 s
+  Signaturkoepfe vollstaendig: 18
+FLASHEN FERTIG

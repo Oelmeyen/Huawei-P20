@@ -1,0 +1,18 @@
+Start 2026-12-24 02:22:00
+Modell: (bootloader) EML-L29 OKAY [  0.002s] Finished. Total time: 0.002s
+Bootloader: (bootloader)  unlocked OKAY [  0.001s] Finished. Total time: 0.001s
+== userdata ==
+Warning: skip copying userdata image avb footer due to sparse image.
+Sending 'userdata' (53 KB)                         OKAY [  0.008s]
+Writing 'userdata'                                 (bootloader) success to erase cryypt info in oeminfo
+OKAY [  0.032s]
+Finished. Total time: 0.098s
+== cache ==
+Warning: skip copying cache image avb footer due to sparse image.
+Sending 'cache' (76 KB)                            OKAY [  0.008s]
+Writing 'cache'                                    OKAY [  0.025s]
+Finished. Total time: 0.084s
+Rebooting                                          OKAY [  0.007s]
+Finished. Total time: 0.008s
+02:23:43 USB: nichts zu sehen
+02:25:37 USB: USB\VID_12D1&PID_103A Android Bootloader Interface

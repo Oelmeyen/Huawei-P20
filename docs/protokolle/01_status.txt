@@ -1,0 +1,47 @@
+Status 2026-12-23 23:17:23
+== Python ==
+Python 3.11.9
+Requirement already satisfied: pyserial>=3.5 in c:\users\<NAME>\appdata\local\programs\python\python311\lib\site-packages (from -r requirements.txt (line 2)) (3.5)
+Requirement already satisfied: pyusb>=1.2.1 in c:\users\<NAME>\appdata\local\programs\python\python311\lib\site-packages (from -r requirements.txt (line 3)) (1.3.1)
+== Loader hisi970 ==
+
+[1] Verifying loader images (check only - no device is touched)
+    ok  xloader.img    9b02bbc87743b18b4ed8f151959f11b9bea9dc0f  @ 0x00022000  (xloader)
+    ok  uce.img        3654556fbb158a55fd1a221bd161939757311362  @ 0x60049000  (uce)
+    ok  fastboot.img   c2968fc1e4f002978d9fd91ff9bff6844049da75  @ 0x16800000  (fastboot)
+
+  Loader folder OK: C:\Users\<NAME>\Downloads\k970unlock\bootloaders\hisi970
+  libusb: C:\Users\<NAME>\Downloads\k970unlock\libusb64.dll
+  libusb backend loads OK.
+
+  Nothing else was done. Run without --check to unlock.
+== Geraete laut Windows ==
+
+Status Class                 FriendlyName                    InstanceId
+------ -----                 ------------                    ----------
+OK     USB                   USB Composite Device            USB\VID_12D1&PID_107E\<SERIENNUMMER>
+OK     WPD                   HUAWEI P20                      USB\CLASS_CO&SUBCLASS_MT&PROT_\7&17FDDA0F&5&0000
+OK     System                Systemlautsprecher              ACPI\PNP0800\4&24015488&0
+OK     AndroidUsbDeviceClass Android Composite ADB Interface USB\VID_12D1&SUBCLASS_42&PROT_01\7&17FDDA0F&5&0002
+== ADB und Fastboot ==
+adb server version (39) doesn't match this client (41); killing...
+* daemon started successfully
+List of devices attached
+<SERIENNUMMER>	device
+ro.product.model = EML-L29
+ro.build.display.id = EML-L29 10.0.0.171(C432E5R1P3)
+ro.huawei.build.display.id = EML-L29 12.0.0.225(C432E5R1P1)
+ro.comp.hl.product_base_version = EML-LGRP2-OVS 12.0.0.225
+ro.comp.hl.product_cust_version = EML-L29-CUST 12.0.0.5(C432)
+ro.huawei.build.version.security_patch = 2022-05-01
+ro.build.version.release = 10
+ro.build.version.emui = EmotionUI_12.0.0
+ro.build.version.security_patch = 2020-07-01
+ro.boot.flash.locked = 1
+ro.boot.verifiedbootstate = green
+  level: 81
+fastboot devices:
+
+== Treiber fuer Testpoint-Modus (12D1:3609) ==
+nicht gefunden
+Schon einmal angeschlossen:

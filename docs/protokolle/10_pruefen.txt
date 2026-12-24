@@ -1,0 +1,12 @@
+Start 2026-12-24 01:35:27
+== Original-Bootloader nach echtem Neustart ==
+(bootloader)  unlocked
+OKAY [  0.001s]
+Finished. Total time: 0.001s
+(bootloader)  FB LockState: LOCKED
+(bootloader)  USER LockState: UNLOCKED
+OKAY [  0.001s]
+Finished. Total time: 0.001s
+Rebooting                                          OKAY [  0.006s]
+Finished. Total time: 0.006s
+FERTIG

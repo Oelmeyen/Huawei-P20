@@ -1,0 +1,42 @@
+Start 2026-12-23 23:43:48
+======================================================================
+  Kirin 970 bootloader unlock  v0.9.0   [DRY RUN]
+======================================================================
+  Only use this on a device you own.
+  It needs the phone opened and a testpoint shorted to ground.
+  The bootloader screen will warn on every boot afterwards.
+  Back up your data and copy the backup off the phone. This route did
+  not wipe the reference device, but the normal unlock path on this
+  platform does factory reset, and that is only one device.
+  Loader folder: C:\Users\<NAME>\Downloads\k970unlock\bootloaders\hisi970
+
+[1] Verifying loader images
+    ok  xloader.img    9b02bbc87743b18b4ed8f151959f11b9bea9dc0f  @ 0x00022000  (xloader)
+    ok  uce.img        3654556fbb158a55fd1a221bd161939757311362  @ 0x60049000  (uce)
+    ok  fastboot.img   c2968fc1e4f002978d9fd91ff9bff6844049da75  @ 0x16800000  (fastboot)
+
+[2] Resume: loader already in RAM, skipping steps 2 and 3
+
+[4] Waiting for the factory loader's fastboot interface
+    connected
+
+[5] Identifying the device
+    product = 'kirin970'
+
+[6] Backing up NVME and OEMINFO
+    nvme     5 MiB from 0xa00000 -> C:\Users\<NAME>\Downloads\k970unlock\backups\nvme_20261223_234349.bin
+    oeminfo  64 MiB from 0x1000000 -> C:\Users\<NAME>\Downloads\k970unlock\backups\oeminfo_20261223_234349.bin
+
+[7] Checking the handler slot
+    slot 0x16b16738 = 0x1682badc
+    matches - safe to proceed
+
+[8] Performing the unlock
+    DRY RUN - would now set slot -> 0x16824ad8, fire oem read@0x1@0x0, restore
+
+======================================================================
+  Dry run finished. Nothing was written.
+======================================================================
+nvme_20261223_234349.bin  5242880 Bytes
+oeminfo_20261223_234349.bin  67108864 Bytes
+FERTIG

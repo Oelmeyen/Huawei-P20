@@ -1,0 +1,140 @@
+Start 2026-12-24 00:43:12
+product = 'kirin970'
+== Bewaehrte Bereiche ==
+  1/2      nvme                   ab     0xa00000      5242880  <entfernt>  leer             0 s
+  2/2      oeminfo                ab    0x1000000     67108864  <entfernt>  leer             2 s
+Loader-Speicher gelesen: 5992448 Byte
+== Partitionen laut Loader ==
+  Antwort auf ptable: :xloader_a:xloader_b:ptable:frp:persist:reserved1:reserved6:vrl:vrl_backup:modem_secure:nvme:certification:oeminfo:secure_storage:modem_om:modemnvm_factory:modemnvm_backup:modemnvm_img:modemnvm_system:hisee_encos:veritykey:ddr_para:reserved2:splash2:bootfail_info:misc:dfx:rrecord:fw_lpm3_a:reserved3_a:hdcp_a:hisee_img_a:hhee_a:hisee_fs_a:fastboot_a:vector_ ... (gekuerzt)
+  xloader_a@0+40000 xloader@0+40000 xloader_b@0+40000 fastboot_a@17e00000+c00000 fastboot@17e00000+c00000 vector_a@18a00000+400000 vector@18a00000+400000 trustfirmware_a@27e00000+200000 trustfirmware@27a00000+200000 teeos_a@1aa00000+800000 teeos@1aa00000+800000 vbmeta_a@2c400000+400000 vbmeta@2c400000+400000 dts_a@26200000+1400000 dts@25e00000+1500000 dto_a@27600000+800000 dto@ ... (gekuerzt)
+  xloader liegt wie xloader_a
+  xloader_b liegt wie xloader_a
+  fastboot liegt wie fastboot_a
+  vector liegt wie vector_a
+  teeos liegt wie teeos_a
+  vbmeta liegt wie vbmeta_a
+  kernel liegt wie kernel_a
+  hhee liegt wie hhee_a
+  hisee_img liegt wie hisee_img_a
+  hisee_fs liegt wie hisee_fs_a
+  isp_boot liegt wie isp_boot_a
+  isp_firmware liegt wie isp_firmware_a
+  fw_hifi liegt wie fw_hifi_a
+  fw_lpm3 liegt wie fw_lpm3_a
+  sensorhub liegt wie sensorhub_a
+  recovery_vbmeta liegt wie recovery_vbmeta_a
+  erecovery_kernel liegt wie erecovery_kernel_a
+  erecovery_ramdisk liegt wie erecovery_ramdisk_a
+  erecovery_vendor liegt wie erecovery_vendor_a
+  erecovery_vbmeta liegt wie erecovery_vbmeta_a
+  modemnvm_update liegt wie modemnvm_update_a
+  modemnvm_cust liegt wie modemnvm_cust_a
+  cust liegt wie cust_a
+  odm liegt wie odm_a
+  vendor liegt wie vendor_a
+  product liegt wie product_a
+  system liegt wie system_a
+  frp liegt wie vrl
+  kpatch liegt wie patch_a
+  reserved3_a liegt wie reserved3
+== Kleine Partitionen: 69, danach grosse: 11, zusammen 16.17 GB, frei 407.1 GB ==
+  1/69     xloader_a              ab          0x0       262144  <entfernt>  xloader          0 s
+  2/69     ptable                 ab          0x0       524288  <entfernt>  ?                0 s
+  3/69     trustfirmware_a        ab   0x27e00000      2097152  <entfernt>  leer             0 s
+  4/69     trustfirmware          ab   0x27a00000      2097152  <entfernt>  ?                0 s
+  5/69     vbmeta_a               ab   0x2c400000      4194304  <entfernt>  avb              0 s
+  6/69     fastboot_a             ab   0x17e00000     12582912  <entfernt>  ?                0 s
+  7/69     kernel_a               ab   0x20a00000     25165824  <entfernt>  bootimg          1 s
+  8/69     fw_lpm3_a              ab   0x16900000       262144  <entfernt>  ?                0 s
+  9/69     vrl                    ab      0x80000       524288  <entfernt>  leer             0 s
+  10/69    vrl_backup             ab     0x100000       524288  <entfernt>  leer             0 s
+  11/69    reserved4              ab   0x32700000      1048576  <entfernt>  leer             0 s
+  12/69    ddr_para               ab    0xd900000      1048576  <entfernt>  leer             0 s
+  13/69    veritykey              ab    0xd800000      1048576  <entfernt>  leer             0 s
+  14/69    certification          ab     0xf00000      1048576  <entfernt>  ?                0 s
+  15/69    hdcp_a                 ab   0x16d00000      1048576  <entfernt>  ?                0 s
+  16/69    isp_boot_a             ab   0x18e00000      2097152  <entfernt>  leer             0 s
+  17/69    recovery_vbmeta_a      ab   0x2c000000      2097152  <entfernt>  avb              0 s
+  18/69    erecovery_vbmeta_a     ab   0x2c200000      2097152  <entfernt>  avb              0 s
+  19/69    ramdisk                ab   0x32000000      2097152  <entfernt>  bootimg          0 s
+  20/69    persist                ab     0x100000      2097152  <entfernt>  leer             0 s
+  21/69    bootfail_info          ab   0x14500000      2097152  <entfernt>  ?                0 s
+  22/69    misc                   ab   0x14700000      2097152  <entfernt>  ?                0 s
+  23/69    reserved3              ab   0x16940000      3932160  <entfernt>  leer             0 s
+  24/69    vector_a               ab   0x18a00000      4194304  <entfernt>  ?                0 s
+  25/69    hhee_a                 ab   0x17200000      4194304  <entfernt>  ?                0 s
+  26/69    hisee_img_a            ab   0x16e00000      4194304  <entfernt>  ?                0 s
+  27/69    hisee_encos            ab    0xd400000      4194304  <entfernt>  leer             0 s
+  28/69    reserved1              ab     0x300000      5242880  <entfernt>  leer             0 s
+  29/69    dto                    ab   0x27300000      7340032  <entfernt>  ?                0 s
+  30/69    teeos_a                ab   0x1aa00000      8388608  <entfernt>  ?                0 s
+  31/69    dto_a                  ab   0x27600000      8388608  <entfernt>  ?                0 s
+  32/69    hisee_fs_a             ab   0x17600000      8388608  <entfernt>  ext4             0 s
+  33/69    preload_a              ab   0x6f800000      8388608  <entfernt>  leer             0 s
+  34/69    preload                ab   0x82800000      8388608  <entfernt>  erofs            0 s
+  35/69    reserved4_a            ab   0x2b800000      8388608  <entfernt>  leer             0 s
+  36/69    modem_secure           ab     0x180000      8912896  <entfernt>  ext4             0 s
+  37/69    fw_hifi_a              ab   0x19e00000     12582912  <entfernt>  ?                0 s
+  38/69    eng_system             ab   0x22200000     12582912  <entfernt>  leer             0 s
+  39/69    eng_vendor             ab   0x2b400000     12582912  <entfernt>  leer             0 s
+  40/69    isp_firmware_a         ab   0x19000000     14680064  <entfernt>  ?                0 s
+  41/69    sensorhub_a            ab   0x1b200000     16777216  <entfernt>  ?                0 s
+  42/69    recovery_vendor_a      ab   0x25200000     16777216  <entfernt>  ?                1 s
+  43/69    recovery_vendor        ab   0x24e00000     16777216  <entfernt>  bootimg          1 s
+  44/69    erecovery_vendor_a     ab   0x1fa00000     16777216  <entfernt>  bootimg          1 s
+  45/69    modemnvm_update_a      ab   0x2c800000     16777216  <entfernt>  ?                1 s
+  46/69    ramdisk_a              ab   0x22200000     16777216  <entfernt>  leer             1 s
+  47/69    modemnvm_factory       ab    0x9000000     16777216  <entfernt>  ?                1 s
+  48/69    modemnvm_backup        ab    0xa000000     16777216  <entfernt>  ?                1 s
+  49/69    modemnvm_system        ab    0xc400000     16777216  <entfernt>  ?                1 s
+  50/69    dfx                    ab   0x14900000     16777216  <entfernt>  ?                1 s
+  51/69    rrecord                ab   0x15900000     16777216  <entfernt>  ?                1 s
+  52/69    dts_a                  ab   0x26200000     20971520  <entfernt>  ?                1 s
+  53/69    modemnvm_img           ab    0xb000000     20971520  <entfernt>  ext4             1 s
+  54/69    dts                    ab   0x25e00000     22020096  <entfernt>  ?                1 s
+  55/69    erecovery_kernel_a     ab   0x1c200000     25165824  <entfernt>  bootimg          1 s
+  56/69    reserved2              ab    0xda00000     28311552  <entfernt>  leer             1 s
+  57/69    recovery_ramdisk_a     ab   0x23200000     33554432  <entfernt>  ?                1 s
+  58/69    recovery_ramdisk       ab   0x22e00000     33554432  <entfernt>  bootimg          1 s
+  59/69    erecovery_ramdisk_a    ab   0x1da00000     33554432  <entfernt>  bootimg          1 s
+  60/69    version_a              ab   0x32000000     33554432  <entfernt>  bootimg          1 s
+  61/69    version                ab   0x80800000     33554432  <entfernt>  erofs            1 s
+  62/69    patch_a                ab   0x30000000     33554432  <entfernt>  leer             1 s
+  63/69    reserved5              ab   0x83000000     33554432  <entfernt>  leer             1 s
+  64/69    secure_storage         ab    0x5000000     33554432  <entfernt>  ext4             1 s
+  65/69    preavs                 ab   0x7e800000     33554432  <entfernt>  erofs            1 s
+  66/69    modem_om               ab    0x7000000     33554432  <entfernt>  ext4             1 s
+  67/69    modemnvm_cust_a        ab   0x2d800000     41943040  <entfernt>  ?                1 s
+  68/69    modem_fw_a             ab   0x28000000     58720256  <entfernt>  leer             2 s
+  69/69    modem_fw               ab   0x27c00000     58720256  <entfernt>  ext4             2 s
+== Versuch: echte Partitionstabelle ==
+  roh ueber nvme ab 0x1000: USBTimeoutError
+  roh ueber nvme ab 0x0: USBTimeoutError
+  roh ueber nvme ab 0x0: USBTimeoutError
+  roh ueber kernel_a ab 0x1000: USBTimeoutError
+  roh ueber kernel_a ab 0x0: USBTimeoutError
+  roh ueber kernel_a ab 0x0: USBTimeoutError
+  roh ueber kernel ab 0x1000: USBTimeoutError
+  roh ueber kernel ab 0x0: USBTimeoutError
+  roh ueber kernel ab 0x0: USBTimeoutError
+  roh ueber xloader_a ab 0x1000: 20480 Byte, Tabelle: nein
+  roh ueber xloader_a ab 0x0: 4096 Byte, Tabelle: nein
+  roh ueber xloader_a ab 0x0: USBTimeoutError
+  roh ueber xloader ab 0x1000: 20480 Byte, Tabelle: nein
+  roh ueber xloader ab 0x0: 4096 Byte, Tabelle: nein
+  roh ueber xloader ab 0x0: USBTimeoutError
+  1/11     splash2                ab    0xf500000     83886080  <entfernt>  ext4             2 s
+  2/11     patch                  ab   0x8d000000    100663296  <entfernt>  ext4             3 s
+  3/11     cache                  ab   0x85000000    134217728  <entfernt>  ext4             4 s
+  4/11     odm_a                  ab   0x7c000000    150994944  <entfernt>  leer             5 s
+  5/11     cust_a                 ab   0x70000000    201326592  <entfernt>  leer             6 s
+  6/11     product_a              ab   0x8d000000    201326592  <entfernt>  ext4             6 s
+  7/11     hibench_data           ab  0x1f5000000    536870912  <entfernt>  leer             16 s
+  8/11     vendor_a               ab   0x34000000    998244352  <entfernt>  ?                31 s
+  9/11     preas                  ab   0x32800000   1275068416  <entfernt>  erofs            39 s
+  10/11    system_a               ab   0x99000000   5704253440  <entfernt>  ?                170 s
+  11/11    super                  ab   0x93000000   5771362304  <entfernt>  leer             170 s
+Gesichert: 82, Fehler: 0
+xloader dabei: ja
+Ordner: C:\Users\<NAME>\Downloads\k970unlock\backups\voll_20261224_004312
+SICHERUNG FERTIG

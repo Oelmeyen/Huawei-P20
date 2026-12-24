@@ -1,0 +1,24 @@
+Start 2026-12-23 23:23:50
+== Treiber HUAWEI USB COM 1.0 ==
+bereit: C:\WINDOWS\INF\oem34.inf
+Zuweisung bereit, Strukturen 32 1568 584
+== Fastboot-Test ==
+List of devices attached
+<SERIENNUMMER>	device
+
+Telefon startet jetzt in den Fastboot-Modus...
+<SERIENNUMMER>	 fastboot
+(bootloader)  locked
+OKAY [  0.001s]
+Finished. Total time: 0.001s
+(bootloader)  FB LockState: LOCKED
+(bootloader)  USER LockState: LOCKED
+OKAY [  0.001s]
+Finished. Total time: 0.001s
+== Sieht das Unlock-Tool das Geraet? ==
+True
+True True
+Telefon startet wieder normal...
+Rebooting                                          OKAY [  0.012s]
+Finished. Total time: 0.012s
+VORBEREITUNG FERTIG
